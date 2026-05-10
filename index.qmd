@@ -1,0 +1,123 @@
+---
+title: "How to Create a Digital Flashcard Set Using Quizlet"
+author: "Ron Roberto"
+date: "May 9, 2026"
+format: html
+---
+
+# Tutorial Assignment
+
+## Brief Description
+
+This tutorial explains how to create a digital anatomy flashcard set using Quizlet. The example focuses on the appendicular skeleton, specifically identifying bones such as the femur. Digital flashcards can help students practice bone identification, review anatomical terms, and prepare for lab practicals.
+
+## Materials Needed
+
+-   A Quizlet account
+-   Anatomy notes or textbook/lab manual
+-   Labeled or unlabeled skeletal images
+-   A computer or tablet
+-   Reliable anatomy image references
+
+## Step 1: Create a Quizlet Account
+
+Go to Quizlet and create a free account, or log in if you already have one. Having an account allows you to save flashcard sets, organize them into folders, and access different study modes.
+
+## Step 2: Gather Your Anatomy Notes
+
+Before making the flashcard set, gather your class notes, textbook information, and lab materials. For this tutorial, the focus will be on the **appendicular skeleton**, which includes the bones of the upper and lower limbs, shoulders, and pelvis.
+
+## Step 3: Create a Folder for Organization
+
+Once anatomy notes are taken, proceed to Quizlet.com. On the left side of the Quizlet screen, click **“New folder.”** Name the folder: **Ch. 6 \| Skeletal System.** Click "**Create**"
+
+**\
+**![](images/clipboard-2308804168.png){width="529"}
+
+This folder will help keep your anatomy flashcard sets organized. You can create separate sets inside this folder for different topics, such as the axial skeleton, appendicular skeleton, skull bones, or bone markings.
+
+## Step 4: Add a New Set
+
+Inside the folder, click **“Add study materials.”** Then select **“Create new”** and choose **“Flashcard set.”**
+
+![](images/clipboard-1712934676.png){width="621"}
+
+![](images/clipboard-2232450372.png)
+
+## Step 5: Title the Flashcard Set
+
+In the title section, type:
+
+**Appendicular Skeleton**
+
+This title clearly identifies the topic of the flashcard set.
+
+## Step 6: Enter the Answer as the Term
+
+Under **“Enter term,”** type the answer that should appear on the back of the flashcard.
+
+Example:
+
+![](images/clipboard-1930070333.png)
+
+**Femur (2)**
+
+The “2” shows that there are two femurs, one in each lower limb.
+
+## Step 7: Add the Question and Image
+
+Under **“Enter definition,”** type a guiding question such as:
+
+![](images/clipboard-3683502804.png)
+
+**What is the bone in the image? Name the skeletal region it belongs to.**
+
+Then insert an image of the femur. Be sure to cross-reference the image with your anatomy notes, textbook, or lab manual to make sure the bone is labeled correctly.
+
+Click the image icon and search femur. See how Quizlet shows other bones other than the femur. Be sure to cross-reference images.
+
+![](images/clipboard-1320558627.png)
+
+This is how one complete set up should look like:\
+![](images/clipboard-4124422254.png)
+
+## Step 8: Repeat for the Remaining Bones
+
+Continue adding flashcards for the other bones of the appendicular skeleton. Each card should include a clear prompt, an accurate image, and the correct bone name on the answer side.
+
+Examples of other bones to include are:
+
+-   Humerus
+-   Radius
+-   Ulna
+-   Carpals
+-   Metacarpals
+-   Phalanges
+-   Coxal bone
+-   Patella
+-   Tibia
+-   Fibula
+-   Tarsals
+-   Metatarsals
+
+## Step 9: Create the Set
+
+Once all flashcards have been added, click **“Create.”** Your flashcard set will now be saved in Quizlet and can be reviewed anytime.
+
+Here is how the flash cards should look like:
+
+**(Front)**
+
+![](images/clipboard-4194991582.png)
+
+**(Back)**
+
+![](images/clipboard-523425823.png)
+
+## Step 10: Practice Using Quizlet Study Modes
+
+Quizlet offers several study modes that can help with information retention. These include flashcards, practice tests, matching, and other review tools. Using multiple study modes can help reinforce anatomy terms and improve recall for lab practicals.
+
+## Closing Remarks
+
+Creating a Quizlet flashcard set is a simple and effective way to study anatomy. By combining images, guiding questions, and correct anatomical terms, students can practice identifying bones and remembering which skeletal region they belong to. This method is especially helpful for studying the appendicular skeleton because many bones must be recognized visually.
